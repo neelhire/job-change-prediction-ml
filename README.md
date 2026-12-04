@@ -101,6 +101,18 @@ The classification threshold of 0.50 was selected based on validation F1-score p
 
 ## Streamlit Application
 
+
+### Application Screenshots
+
+**1. Employee Information Input Form**
+
+![Employee Information Input Form](screenshots/app_interface.png)
+
+**2. Job Change Prediction Results**
+
+![Job Change Prediction Results](screenshots/prediction_result.png)
+
+
 The project includes an interactive web application built with Streamlit.
 
 The application allows users to enter employee-related information and receive:
