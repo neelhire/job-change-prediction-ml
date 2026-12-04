@@ -101,6 +101,8 @@ The classification threshold of 0.50 was selected based on validation F1-score p
 
 ## Streamlit Application
 
+🚀 **Try the live application:** [Talent Insight – Employee Job Change Predictor](https://job-change-prediction-ml-m5e6vzgkpetzxqzyok7and.streamlit.app/)
+
 
 ### Application Screenshots
 
